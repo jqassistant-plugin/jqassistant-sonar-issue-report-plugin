@@ -34,7 +34,7 @@ import static com.fasterxml.jackson.annotation.JsonInclude.Include.NON_NULL;
 @Default
 @Slf4j
 public class SonarIssueReportPlugin implements ReportPlugin {
-    public static final String REPORT_DIRECTORY = "sonar-issue";
+    public static final String REPORT_DIRECTORY = "sonar-issues";
     public static final String REPORT_FILE = "jqassistant-sonar-issue-report.json";
     public static final String PROPERTY_DEFAULT_LOCATION = "sonar.issue.report.default-location";
     private static final SeverityMapper SEVERITY_MAPPER = Mappers.getMapper(SeverityMapper.class);
