@@ -5,11 +5,10 @@ jqassistant:
       version: 1.0.0-SNAPSHOT
 
   analyze:
-    rule:
-      default-concept-severity: INFO
     groups:
       - sonar-issue-report-it
     report:
+      fail-on-severity: blocker
       properties:
         sonar.issue.report.default-location: pom.xml
 

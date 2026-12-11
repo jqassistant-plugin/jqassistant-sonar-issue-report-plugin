@@ -24,7 +24,7 @@
             ]]></cypher>
     </concept>
 
-    <constraint id="sonar-issue-report-it:ConstraintWithFailures" severity="minor">
+    <constraint id="sonar-issue-report-it:ConstraintWithFailures">
         <requiresConcept refId="sonar-issue-report-it:Loc"/>
         <description>Failure-Location</description>
         <cypher><![CDATA[
@@ -38,7 +38,7 @@
         <report primaryColumn="M"/>
     </constraint>
 
-    <constraint id="sonar-issue-report-it:ConstraintWithoutLocation" severity="minor">
+    <constraint id="sonar-issue-report-it:ConstraintWithoutLocation">
 
         <description>A failing constraint without location.</description>
         <cypher><![CDATA[
