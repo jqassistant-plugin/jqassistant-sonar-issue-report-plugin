@@ -1,0 +1,13 @@
+jqassistant:
+  plugins:
+    - group-id: org.jqassistant.plugin
+      artifact-id: jqassistant-sonar-issue-report-plugin
+      version: 1.0.0-SNAPSHOT
+
+  analyze:
+    rule:
+      default-concept-severity: INFO
+    report:
+      properties:
+        sonar.issue.report.default-location: pom.xml
+
