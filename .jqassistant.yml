@@ -7,6 +7,8 @@ jqassistant:
   analyze:
     rule:
       default-concept-severity: INFO
+    groups:
+      - sonar-issue-report-it
     report:
       properties:
         sonar.issue.report.default-location: pom.xml
