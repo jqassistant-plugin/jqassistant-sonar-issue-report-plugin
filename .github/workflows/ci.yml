@@ -4,7 +4,7 @@ name: CI
 on:
   push:
     branches:
-      - main
+      - jQA-actions-tester
     tags-ignore:
       - "*"
   pull_request:
@@ -18,10 +18,14 @@ concurrency:
 
 jobs:
   build:
-    uses: jqassistant/jqassistant-github-actions/.github/workflows/ci.yml@main
+    uses: jqassistant/jqassistant-github-actions/.github/workflows/ci.yml@27-sonarqubesonarcloud-steps-should-be-executed-on-feature-branches
+    with:
+      sonar_project_key: "jqassistant-plugin_jqassistant-sonar-issue-report-plugin"
+      sonar_organization: "jqassistant-plugin"
     secrets:
       ossrh_username: ${{ secrets.OSSRH_USERNAME }}
       ossrh_password: ${{ secrets.OSSRH_PASSWORD }}
       ossrh_signing_key: ${{ secrets.OSSRH_SIGNING_KEY }}
       ossrh_signing_password: ${{ secrets.OSSRH_SIGNING_PASSWORD }}
       sonar_token: ${{ secrets.SONAR_TOKEN }}
+      sonarcloud_token: ${{ secrets.SONARCLOUD_TOKEN }}
